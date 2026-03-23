@@ -719,19 +719,19 @@
             updateValue(currentValue + step);
         };
 
-        // 可选：添加直接输入功能
-        valueDisplay.style.cursor = 'pointer';
-        valueDisplay.onclick = (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const newValue = prompt('请输入数值', currentValue);
-            if (newValue !== null) {
-                const numValue = parseFloat(newValue);
-                if (!isNaN(numValue)) {
-                    updateValue(numValue);
-                }
-            }
-        };
+        // // 可选：添加直接输入功能
+        // valueDisplay.style.cursor = 'pointer';
+        // valueDisplay.onclick = (e) => {
+        //     e.preventDefault();
+        //     e.stopPropagation();
+        //     const newValue = prompt('请输入数值', currentValue);
+        //     if (newValue !== null) {
+        //         const numValue = parseFloat(newValue);
+        //         if (!isNaN(numValue)) {
+        //             updateValue(numValue);
+        //         }
+        //     }
+        // };
 
         controlGroup.appendChild(decreaseBtn);
         controlGroup.appendChild(valueDisplay);
