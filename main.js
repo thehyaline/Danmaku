@@ -2026,7 +2026,7 @@
             infoContainer.className = 'pageTitle';
             document.querySelector('div.skinHeader').appendChild(infoContainer);
         }
-        infoContainer.innerText = `弹幕匹配信息：${info.animeTitle} - ${info.episodeTitle}`;
+        // infoContainer.innerText = `弹幕匹配信息：${info.animeTitle} - ${info.episodeTitle}`;
     }
 
     function reloadDanmaku(type = 'check') {
