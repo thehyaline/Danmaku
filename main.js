@@ -2026,7 +2026,7 @@
             infoContainer.className = 'pageTitle';
             document.querySelector('div.skinHeader').appendChild(infoContainer);
         }
-        // infoContainer.innerText = `弹幕匹配信息：${info.animeTitle} - ${info.episodeTitle}`;
+        infoContainer.innerText = `弹幕匹配信息：${info.animeTitle} - ${info.episodeTitle}`;
     }
 
     function reloadDanmaku(type = 'check') {
@@ -2090,7 +2090,7 @@
                         reject('当前播放视频未变动');
                     } else {
                         window.ede.episode_info = info;
-                        displayDanmakuInfo(info);
+                        // displayDanmakuInfo(info);
                         resolve(info.episodeId);
                     }
                 });
